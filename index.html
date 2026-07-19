@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reyhaneh 🌟🔮💕</title>
+<style>
+body{
+margin:0;overflow:hidden;
+display:flex;justify-content:center;align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#111,#2b1055,#000);
+font-family:Arial,sans-serif;
+}
+button{
+font-size:42px;padding:20px 40px;border:none;border-radius:18px;
+background:#ff4da6;color:#fff;cursor:pointer;
+}
+.love{
+position:absolute;
+color:#ff66cc;
+font-size:30px;
+font-weight:bold;
+animation:fall 5s linear forwards;
+}
+@keyframes fall{
+from{transform:translateY(-60px);}
+to{transform:translateY(110vh);}
+}
+</style>
+</head>
+<body>
+<button onclick="startRain()">Reyhaneh 🌟🔮💕</button>
+<script>
+let started=false;
+function startRain(){
+ if(started) return;
+ started=true;
+ setInterval(()=>{
+   const t=document.createElement("div");
+   t.className="love";
+   t.innerHTML="𝒊 𝒍𝒐𝒗𝒆 𝒚𝒐𝒖 🌟🔮💕";
+   t.style.left=Math.random()*window.innerWidth+"px";
+   document.body.appendChild(t);
+   setTimeout(()=>t.remove(),5000);
+ },100);
+}
+</script>
+</body>
+</html>
